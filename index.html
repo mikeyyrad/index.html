@@ -1,0 +1,336 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Important Haley Decision Portal</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#ffd1ff);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+    overflow-x:hidden;
+}
+
+.container{
+    background:white;
+    max-width:750px;
+    width:100%;
+    border-radius:25px;
+    padding:40px;
+    box-shadow:0 15px 40px rgba(0,0,0,.15);
+    position:relative;
+}
+
+h1{
+    text-align:center;
+    color:#ff4f81;
+    margin-bottom:10px;
+    font-size:2.5rem;
+}
+
+.subtitle{
+    text-align:center;
+    color:#666;
+    margin-bottom:30px;
+}
+
+.card{
+    background:#fff7fa;
+    padding:25px;
+    border-radius:18px;
+    margin-bottom:20px;
+}
+
+.card h2{
+    color:#ff4f81;
+    margin-bottom:15px;
+}
+
+.option{
+    display:block;
+    margin-bottom:12px;
+    padding:12px;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.option:hover{
+    background:#ffe6ef;
+}
+
+.fun-note{
+    font-size:.85rem;
+    color:#777;
+    margin-left:8px;
+}
+
+.favorite{
+    color:#ff4f81;
+    font-weight:700;
+}
+
+button{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:15px;
+    background:#ff4f81;
+    color:white;
+    font-size:1.1rem;
+    font-weight:700;
+    cursor:pointer;
+    transition:.25s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    background:#ff3970;
+}
+
+.hidden{
+    display:none;
+}
+
+#success{
+    text-align:center;
+    padding-top:20px;
+}
+
+#success h2{
+    color:#ff4f81;
+    margin-bottom:15px;
+}
+
+.cute-message{
+    margin-top:25px;
+    padding:20px;
+    background:#fff7fa;
+    border-radius:15px;
+    border:2px dashed #ff9aba;
+    animation:fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.heart{
+    position:fixed;
+    font-size:20px;
+    animation:floatUp 4s linear forwards;
+    pointer-events:none;
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-300px);
+        opacity:0;
+    }
+}
+
+.footer{
+    text-align:center;
+    margin-top:25px;
+    color:#999;
+    font-size:.9rem;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div id="formSection">
+
+        <h1>💖 Haley's Official Date Selection Portal 💖</h1>
+
+        <p class="subtitle">
+            Hello Haley. Michael has requested your assistance with a very important matter...
+            specifically whether you'd like to go on a date with him on
+            <strong>June 26th</strong>.
+        </p>
+
+        <div class="card">
+            <h2>🍣 First: What food sounds best?</h2>
+
+            <label class="option">
+                <input type="radio" name="food" value="Sushi" checked>
+                <span class="favorite">🍣 Sushi (The reigning champion)</span>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="food" value="Italian">
+                🍝 Italian
+            </label>
+
+            <label class="option">
+                <input type="radio" name="food" value="Mexican">
+                🌮 Mexican
+            </label>
+
+            <label class="option">
+                <input type="radio" name="food" value="Burgers">
+                🍔 Burgers
+            </label>
+
+            <label class="option">
+                <input type="radio" name="food" value="Surprise Me">
+                🎲 Surprise Me
+            </label>
+        </div>
+
+        <div class="card">
+            <h2>⏰ Pick a Time</h2>
+
+            <label class="option">
+                <input type="radio" name="time" value="6:30 PM">
+                6:30 PM
+                <span class="fun-note">— Basically breakfast by date standards.</span>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="time" value="7:00 PM">
+                7:00 PM
+                <span class="fun-note">— Respectable. Very adult of us.</span>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="time" value="7:30 PM" checked>
+                <strong>7:30 PM ⭐</strong>
+                <span class="fun-note">— Michael's totally unbiased favorite time.</span>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="time" value="8:00 PM">
+                8:00 PM
+                <span class="fun-note">— Fashionably late energy.</span>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="time" value="8:30 PM">
+                8:30 PM
+                <span class="fun-note">— Getting dangerously close to grandma bedtime.</span>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="time" value="9:00 PM">
+                9:00 PM
+                <span class="fun-note">— Haley, are we vampires?</span>
+            </label>
+        </div>
+
+        <button onclick="submitDateRequest()">
+            💌 Submit Official Date Response
+        </button>
+
+    </div>
+
+    <div id="success" class="hidden">
+        <h2>🎉 Response Successfully Filed 🎉</h2>
+
+        <p id="summary"></p>
+
+        <div class="cute-message">
+            <h3>💖 Secret Message for Haley 💖</h3>
+
+            <p>
+                Haley,
+                <br><br>
+                Thanks for putting up with Michael's dramatic website creation
+                and taking part in this extremely official process.
+                <br><br>
+                The truth is, he didn't really care what food or time you picked
+                (okay... maybe a little about 7:30 😏).
+                <br><br>
+                He mostly just wanted an excuse to spend June 26th with you.
+                ❤️
+                <br><br>
+                Can't wait for our date.
+                <br><br>
+                — Michael
+            </p>
+        </div>
+    </div>
+
+    <div class="footer">
+        Certified by the International Association of Cute Dates™
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<script>
+function submitDateRequest(){
+
+    const food =
+      document.querySelector('input[name="food"]:checked').value;
+
+    const time =
+      document.querySelector('input[name="time"]:checked').value;
+
+    document.getElementById("formSection").style.display = "none";
+
+    document.getElementById("success").classList.remove("hidden");
+
+    document.getElementById("summary").innerHTML =
+        `Haley has selected <strong>${food}</strong> at <strong>${time}</strong> for June 26th. Michael is currently doing a happy dance.`;
+
+    confetti({
+        particleCount: 250,
+        spread: 180,
+        origin: { y: 0.6 }
+    });
+
+    for(let i=0;i<25;i++){
+        setTimeout(createHeart, i * 150);
+    }
+}
+
+function createHeart(){
+    const heart = document.createElement("div");
+
+    heart.classList.add("heart");
+    heart.innerHTML = ["💖","💕","💘","💝"][Math.floor(Math.random()*4)];
+
+    heart.style.left = Math.random()*100 + "vw";
+    heart.style.bottom = "-20px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },4000);
+}
+</script>
+
+</body>
+</html>
+```
